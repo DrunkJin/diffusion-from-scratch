@@ -88,4 +88,4 @@ python train_all.py
 
 ## Related
 
-- Blog post: [Building Diffusion Models from Scratch](https://tildalice.io) on TildAlice
+- Blog post: [Diffusion Models from Scratch: DDPM Training in PyTorch](https://tildalice.io/diffusion-models-from-scratch-ddpm-pytorch/) on TildAlice
